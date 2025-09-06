@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Web Page</title>
+
+    <style>
+
+        div {
+            
+            text-align: center;
+           font-family:  sans-serif;
+           background-color: #8FA31E;
+           padding: 10% 10% 50% 10%;
+           margin: 10% 20% ;
+           border-radius: 20px;
+           
+
+        }
+       body {
+        background-color: #556B2F;
+       }
+       h1 {
+        text-align: center;
+
+       }
+       
+
+        .login_form {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: larger;
+            font-style: normal;
+
+        }
+
+        #login_button {
+            padding: 5px;
+            border-radius: 5px;
+            background-color: #C6D870;
+            margin: 10px;
+        
+            
+        }
+
+        #login_button:hover {
+            background-color: rgb(227, 235, 235);
+            color: rgb(22, 85, 168);
+
+        }
+
+        .input_field {
+            margin: 10px;
+            padding: 10px;
+            border-radius: 10px;
+            background-color: #EFF5D2;
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1>Login Page</h1>
+    <hr>
+    <div>
+        <form action="" method="">
+            <label class="login_form"  for="Username">Username</label>
+            <input class="input_field"  type="text" placeholder="Enter Your Username" required/><br>
+
+            <label class="login_form" for="Password">Password</label>
+            <input class="input_field" type="password" placeholder="Enter your Password" required/><br>
+
+          <!--<input type="submit"/>
+          -->  
+          <button id="login_button">Login</button>
+        </form>
+    </div>
+</body>
+</html>
